@@ -25727,6 +25727,7 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+                "libsource_shim",
             ],
         },
     },
