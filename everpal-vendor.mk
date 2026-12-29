@@ -1083,7 +1083,6 @@ PRODUCT_PACKAGES += \
     libged \
     libgf_ca \
     libgf_hal \
-    libgoodixhwfingerprint \
     libgpu_aux \
     libgpud \
     libgralloc_extra \
