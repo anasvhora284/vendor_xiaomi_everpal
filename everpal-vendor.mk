@@ -306,7 +306,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/everpal/proprietary/vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc \
     vendor/xiaomi/everpal/proprietary/vendor/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.nvram@1.1-sevice.rc \
     vendor/xiaomi/everpal/proprietary/vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc \
-    vendor/xiaomi/everpal/proprietary/vendor/etc/init/vpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vpud.rc \
+    vendor/xiaomi/everpal/proprietary/vendor/etc/init/v3avpud.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/v3avpud.rc \
     vendor/xiaomi/everpal/proprietary/vendor/etc/libnfc-hal-st.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-hal-st.conf \
     vendor/xiaomi/everpal/proprietary/vendor/etc/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     vendor/xiaomi/everpal/proprietary/vendor/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt:$(TARGET_COPY_OUT_VENDOR)/etc/md/cacerts/ikev2/DigiCertGlobalRootCA.crt \
@@ -435,12 +435,6 @@ PRODUCT_PACKAGES += \
     libion_ulit \
     libladder \
     libmtk_drvb \
-    libvcodec_oal \
-    libvcodec_utility \
-    libvcodecdrv \
-    libvcodecdrv_header_stub \
-    libvpu5 \
-    libvpud_vcodec \
     APUWareUtilsServer \
     AVCSecureVdecCA \
     HEVCSecureVdecCA \
@@ -1018,6 +1012,9 @@ PRODUCT_PACKAGES += \
     libcamalgo.platform2 \
     libcamalgo.rotate \
     libcamalgo.utility \
+    libvcodec_utility_v3a \
+    libvcodecdrv_v3a \
+    libvpudv3a_vcodec \
     libcamalgo.vpudsdn \
     libcamalgo.vsf \
     libcamalgo.warp \
@@ -1379,13 +1376,12 @@ PRODUCT_PACKAGES += \
     netdagent \
     nvram_daemon \
     teei_daemon \
-    vpud \
+    v3avpud \
     wmt_launcher \
     wmt_loader \
     vtservice
 
 PRODUCT_PACKAGES += \
-    vendor_lib_libmtk_drvb_so \
     vendor_lib64_libaiselector_so \
     vendor_lib64_libdpframework_so \
     vendor_lib64_libmtk_drvb_so \
